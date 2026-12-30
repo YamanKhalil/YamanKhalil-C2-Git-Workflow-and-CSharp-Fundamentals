@@ -14,5 +14,6 @@ An internal C# (.NET 10) console application that applies a company's compensati
 
 Open a terminal in the repository root directory and run:
 
-   bash
+```bash
 dotnet run --project SalesCommission/SalesCommission.csproj
+```
